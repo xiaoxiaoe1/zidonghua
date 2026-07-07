@@ -1,0 +1,13 @@
+{
+  "originalMsg": null,
+  "extrCode": null,
+  "extrMsg": null,
+  "requestId": null,
+  "returnCode": "00",
+  "returnMsg": "成功",
+  "data": {
+    "orderId": "660020502743136388",
+    "realCheckResult": null,
+    "tipsInfos": null
+  }
+}

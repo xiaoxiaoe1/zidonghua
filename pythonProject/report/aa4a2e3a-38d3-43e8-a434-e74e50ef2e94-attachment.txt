@@ -1,0 +1,5 @@
+执行用例前执行setUp() method is called.
+333333
+user3
+password3
+执行用例后执行tearDown() method is called.
